@@ -366,6 +366,13 @@
         "uploads/lookbook-1.jpg",
         "uploads/lookbook-3.jpg"
       ]
+    },
+    {
+      "type": "video",
+      "description": "I made a little tool that lets you create realistic mockups of folded paper. Drop in your PDF, pick a fold, and watch it open and close in 3D. Then save it as a picture or a video.\n\nIt runs in your browser and your files stay on your own computer. It's completely free, so feel free to use it yourself!",
+      "url": "https://jamiederooij.github.io/paper-fold-mockup/",
+      "video": "uploads/paper-fold-mockup-showcase.mp4",
+      "title": "Folding tool"
     }
   ]
 }
