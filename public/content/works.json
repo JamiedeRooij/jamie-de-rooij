@@ -378,6 +378,16 @@
       "type": "image",
       "title": "Go Ahead Eagles - Ajax",
       "image": "uploads/frame-622.png"
+    },
+    {
+      "type": "image",
+      "title": "Editorial layout",
+      "image": "uploads/frame-366.png"
+    },
+    {
+      "type": "video",
+      "title": "Micrographics honoring print design",
+      "video": "uploads/print-stopmotion.mp4"
     }
   ]
 }
