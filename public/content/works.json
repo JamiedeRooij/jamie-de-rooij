@@ -199,6 +199,11 @@
     },
     {
       "type": "image",
+      "title": "Go Ahead Eagles - Ajax",
+      "image": "uploads/frame-622.png"
+    },
+    {
+      "type": "image",
       "image": "uploads/bcz6urnf44sskgf0hchsquq8emm.png.avif",
       "title": "Intelligent Storage Solution",
       "profession": "Illustration"
@@ -329,6 +334,13 @@
       ]
     },
     {
+      "type": "video",
+      "description": "I made a little tool that lets you create realistic mockups of folded paper. Drop in your PDF, pick a fold, and watch it open and close in 3D. Then save it as a picture or a video.\n\nIt runs in your browser and your files stay on your own computer. It's completely free, so feel free to use it yourself!",
+      "url": "https://jamiederooij.github.io/paper-fold-mockup/",
+      "video": "uploads/paper-fold-mockup-showcase.mp4",
+      "title": "Folding tool"
+    },
+    {
       "type": "slideshow",
       "title": "Conspiracy Theories",
       "description": "An editorial deep-dive into the linguistic subcultures of the internet. This publication catalogs and arranges the specific jargon and visual cues used by online communities to \"prove\" conspiracy theories. It’s an investigation into how language is weaponized to build alternative realities.",
@@ -366,18 +378,6 @@
         "uploads/lookbook-1.jpg",
         "uploads/lookbook-3.jpg"
       ]
-    },
-    {
-      "type": "video",
-      "description": "I made a little tool that lets you create realistic mockups of folded paper. Drop in your PDF, pick a fold, and watch it open and close in 3D. Then save it as a picture or a video.\n\nIt runs in your browser and your files stay on your own computer. It's completely free, so feel free to use it yourself!",
-      "url": "https://jamiederooij.github.io/paper-fold-mockup/",
-      "video": "uploads/paper-fold-mockup-showcase.mp4",
-      "title": "Folding tool"
-    },
-    {
-      "type": "image",
-      "title": "Go Ahead Eagles - Ajax",
-      "image": "uploads/frame-622.png"
     },
     {
       "type": "image",
